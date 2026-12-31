@@ -1,38 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-labelledby="t">
-<title id="t">Parker Morrow: M.A. Quantitative Economics. Causal inference, health economics, machine learning.</title>
-<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace;font-size:14px;white-space:pre}.b{font-weight:bold}</style>
-<rect width="860" height="300" rx="10" fill="#282c34"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" role="img" aria-labelledby="t">
+<title id="t">Parker Morrow: M.A. Quantitative Economics. Causal inference, health economics, forecasting.</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace;font-size:13px;white-space:pre}.b{font-weight:bold}</style>
+<rect width="880" height="430" rx="10" fill="#282c34"/>
 <circle cx="20" cy="18" r="6" fill="#e06c75"/>
 <circle cx="40" cy="18" r="6" fill="#e5c07b"/>
 <circle cx="60" cy="18" r="6" fill="#98c379"/>
-<text x="430" y="23" fill="#7f8796" text-anchor="middle">smokepm@github</text>
-<text x="24" y="62" fill="#98c379" textLength="25.2" lengthAdjust="spacingAndGlyphs" class="b">~ $</text>
-<text x="57.6" y="62" fill="#e6e9ef" textLength="58.8" lengthAdjust="spacingAndGlyphs">mefetch</text>
-<text x="99.2" y="98" fill="#61afef" textLength="58.8" lengthAdjust="spacingAndGlyphs" class="b">,'''''.</text>
-<text x="90.8" y="117" fill="#61afef" textLength="75.6" lengthAdjust="spacingAndGlyphs" class="b">|   ,.  |</text>
-<text x="90.8" y="136" fill="#61afef" textLength="75.6" lengthAdjust="spacingAndGlyphs" class="b">|  |  '_'</text>
-<text x="48.8" y="155" fill="#61afef" textLength="92.4" lengthAdjust="spacingAndGlyphs" class="b">,....|  |..</text>
-<text x="32" y="174" fill="#61afef" textLength="117.6" lengthAdjust="spacingAndGlyphs" class="b">.'  ,_;|   ..'</text>
-<text x="32" y="193" fill="#61afef" textLength="92.4" lengthAdjust="spacingAndGlyphs" class="b">|  |   |  |</text>
-<text x="32" y="212" fill="#61afef" textLength="92.4" lengthAdjust="spacingAndGlyphs" class="b">|  ',_,'  |</text>
-<text x="40.4" y="231" fill="#61afef" textLength="75.6" lengthAdjust="spacingAndGlyphs" class="b">'.     ,'</text>
-<text x="57.2" y="250" fill="#61afef" textLength="42.0" lengthAdjust="spacingAndGlyphs" class="b">'''''</text>
-<text x="232" y="98" fill="#61afef" textLength="109.2" lengthAdjust="spacingAndGlyphs" class="b">parker@github</text>
-<text x="232" y="117" fill="#7f8796" textLength="109.2" lengthAdjust="spacingAndGlyphs">-------------</text>
-<text x="232" y="142" fill="#c678dd" textLength="50.4" lengthAdjust="spacingAndGlyphs" class="b">Degree</text>
-<text x="332.8" y="142" fill="#d7dae0" textLength="403.2" lengthAdjust="spacingAndGlyphs">M.A. Quantitative Economics, Cal State Fullerton</text>
-<text x="232" y="165" fill="#c678dd" textLength="42.0" lengthAdjust="spacingAndGlyphs" class="b">Focus</text>
-<text x="332.8" y="165" fill="#d7dae0" textLength="436.8" lengthAdjust="spacingAndGlyphs">Causal inference, health economics, machine learning</text>
-<text x="232" y="188" fill="#c678dd" textLength="75.6" lengthAdjust="spacingAndGlyphs" class="b">Languages</text>
-<text x="332.8" y="188" fill="#d7dae0" textLength="285.6" lengthAdjust="spacingAndGlyphs">Python, R, Stata, SQL, Bash, LaTeX</text>
-<text x="232" y="211" fill="#c678dd" textLength="16.8" lengthAdjust="spacingAndGlyphs" class="b">OS</text>
-<text x="332.8" y="211" fill="#d7dae0" textLength="50.4" lengthAdjust="spacingAndGlyphs">Fedora</text>
-<text x="232" y="234" fill="#c678dd" textLength="67.2" lengthAdjust="spacingAndGlyphs" class="b">Building</text>
-<text x="332.8" y="234" fill="#d7dae0" textLength="403.2" lengthAdjust="spacingAndGlyphs">spawn, for running AI coding agents side by side</text>
-<rect x="232" y="258" width="24" height="14" rx="3" fill="#e06c75"/>
-<rect x="262" y="258" width="24" height="14" rx="3" fill="#e5c07b"/>
-<rect x="292" y="258" width="24" height="14" rx="3" fill="#98c379"/>
-<rect x="322" y="258" width="24" height="14" rx="3" fill="#56b6c2"/>
-<rect x="352" y="258" width="24" height="14" rx="3" fill="#61afef"/>
-<rect x="382" y="258" width="24" height="14" rx="3" fill="#c678dd"/>
+<text x="440" y="23" fill="#7f8796" text-anchor="middle">smokepm@github</text>
+<text x="24" y="60" fill="#98c379" class="b" textLength="23.4" lengthAdjust="spacingAndGlyphs">~ $</text>
+<text x="55.2" y="60" fill="#f5f7fa" textLength="54.6" lengthAdjust="spacingAndGlyphs">mefetch</text>
+<text x="125.4" y="94" fill="#61afef" class="b" textLength="93.6" lengthAdjust="spacingAndGlyphs">.',;::::;,'.</text>
+<text x="94.2" y="111" fill="#61afef" class="b" textLength="156.0" lengthAdjust="spacingAndGlyphs">.';:cccccccccccc:;,.</text>
+<text x="70.8" y="128" fill="#61afef" class="b" textLength="202.8" lengthAdjust="spacingAndGlyphs">.;cccccccccccccccccccccc;.</text>
+<text x="55.2" y="145" fill="#61afef" class="b" textLength="234.0" lengthAdjust="spacingAndGlyphs">.:cccccccccccccccccccccccccc:.</text>
+<text x="39.6" y="162" fill="#61afef" class="b" textLength="124.8" lengthAdjust="spacingAndGlyphs">.;ccccccccccccc;</text>
+<text x="164.4" y="162" fill="#f5f7fa" class="b" textLength="62.4" lengthAdjust="spacingAndGlyphs">.:dddl:.</text>
+<text x="226.8" y="162" fill="#61afef" class="b" textLength="78.0" lengthAdjust="spacingAndGlyphs">;ccccccc;.</text>
+<text x="31.8" y="179" fill="#61afef" class="b" textLength="124.8" lengthAdjust="spacingAndGlyphs">.:ccccccccccccc;</text>
+<text x="156.6" y="179" fill="#f5f7fa" class="b" textLength="78.0" lengthAdjust="spacingAndGlyphs">OWMKOOXMWd</text>
+<text x="234.6" y="179" fill="#61afef" class="b" textLength="78.0" lengthAdjust="spacingAndGlyphs">;ccccccc:.</text>
+<text x="24" y="196" fill="#61afef" class="b" textLength="124.8" lengthAdjust="spacingAndGlyphs">.:ccccccccccccc;</text>
+<text x="148.8" y="196" fill="#f5f7fa" class="b" textLength="31.2" lengthAdjust="spacingAndGlyphs">KMMc</text>
+<text x="180" y="196" fill="#61afef" class="b" textLength="31.2" lengthAdjust="spacingAndGlyphs">;cc;</text>
+<text x="211.2" y="196" fill="#f5f7fa" class="b" textLength="31.2" lengthAdjust="spacingAndGlyphs">xMMc</text>
+<text x="242.4" y="196" fill="#61afef" class="b" textLength="78.0" lengthAdjust="spacingAndGlyphs">;ccccccc:.</text>
+<text x="24" y="213" fill="#61afef" class="b" textLength="124.8" lengthAdjust="spacingAndGlyphs">,cccccccccccccc;</text>
+<text x="148.8" y="213" fill="#f5f7fa" class="b" textLength="31.2" lengthAdjust="spacingAndGlyphs">MMM.</text>
+<text x="180" y="213" fill="#61afef" class="b" textLength="31.2" lengthAdjust="spacingAndGlyphs">;cc;</text>
+<text x="211.2" y="213" fill="#f5f7fa" class="b" textLength="31.2" lengthAdjust="spacingAndGlyphs">;WW:</text>
+<text x="242.4" y="213" fill="#61afef" class="b" textLength="78.0" lengthAdjust="spacingAndGlyphs">;cccccccc,</text>
+<text x="24" y="230" fill="#61afef" class="b" textLength="124.8" lengthAdjust="spacingAndGlyphs">:cccccccccccccc;</text>
+<text x="148.8" y="230" fill="#f5f7fa" class="b" textLength="31.2" lengthAdjust="spacingAndGlyphs">MMM.</text>
+<text x="180" y="230" fill="#61afef" class="b" textLength="140.4" lengthAdjust="spacingAndGlyphs">;cccccccccccccccc:</text>
+<text x="24" y="247" fill="#61afef" class="b" textLength="70.2" lengthAdjust="spacingAndGlyphs">:ccccccc;</text>
+<text x="94.2" y="247" fill="#f5f7fa" class="b" textLength="46.8" lengthAdjust="spacingAndGlyphs">oxOOOo</text>
+<text x="141" y="247" fill="#61afef" class="b" textLength="7.8" lengthAdjust="spacingAndGlyphs">;</text>
+<text x="148.8" y="247" fill="#f5f7fa" class="b" textLength="62.4" lengthAdjust="spacingAndGlyphs">MMM0OOk.</text>
+<text x="211.2" y="247" fill="#61afef" class="b" textLength="109.2" lengthAdjust="spacingAndGlyphs">;cccccccccccc:</text>
+<text x="24" y="264" fill="#61afef" class="b" textLength="54.6" lengthAdjust="spacingAndGlyphs">cccccc;</text>
+<text x="78.6" y="264" fill="#f5f7fa" class="b" textLength="62.4" lengthAdjust="spacingAndGlyphs">0MMKxdd:</text>
+<text x="141" y="264" fill="#61afef" class="b" textLength="7.8" lengthAdjust="spacingAndGlyphs">;</text>
+<text x="148.8" y="264" fill="#f5f7fa" class="b" textLength="62.4" lengthAdjust="spacingAndGlyphs">MMMkddc.</text>
+<text x="211.2" y="264" fill="#61afef" class="b" textLength="109.2" lengthAdjust="spacingAndGlyphs">;cccccccccccc;</text>
+<text x="24" y="281" fill="#61afef" class="b" textLength="46.8" lengthAdjust="spacingAndGlyphs">ccccc;</text>
+<text x="70.8" y="281" fill="#f5f7fa" class="b" textLength="31.2" lengthAdjust="spacingAndGlyphs">XM0'</text>
+<text x="102" y="281" fill="#61afef" class="b" textLength="46.8" lengthAdjust="spacingAndGlyphs">;cccc;</text>
+<text x="148.8" y="281" fill="#f5f7fa" class="b" textLength="31.2" lengthAdjust="spacingAndGlyphs">MMM.</text>
+<text x="180" y="281" fill="#61afef" class="b" textLength="140.4" lengthAdjust="spacingAndGlyphs">;cccccccccccccccc'</text>
+<text x="24" y="298" fill="#61afef" class="b" textLength="46.8" lengthAdjust="spacingAndGlyphs">ccccc;</text>
+<text x="70.8" y="298" fill="#f5f7fa" class="b" textLength="23.4" lengthAdjust="spacingAndGlyphs">MMo</text>
+<text x="94.2" y="298" fill="#61afef" class="b" textLength="54.6" lengthAdjust="spacingAndGlyphs">;ccccc;</text>
+<text x="148.8" y="298" fill="#f5f7fa" class="b" textLength="31.2" lengthAdjust="spacingAndGlyphs">MMW.</text>
+<text x="180" y="298" fill="#61afef" class="b" textLength="132.6" lengthAdjust="spacingAndGlyphs">;ccccccccccccccc;</text>
+<text x="24" y="315" fill="#61afef" class="b" textLength="46.8" lengthAdjust="spacingAndGlyphs">ccccc;</text>
+<text x="70.8" y="315" fill="#f5f7fa" class="b" textLength="39.0" lengthAdjust="spacingAndGlyphs">0MNc.</text>
+<text x="109.8" y="315" fill="#61afef" class="b" textLength="23.4" lengthAdjust="spacingAndGlyphs">ccc</text>
+<text x="133.2" y="315" fill="#f5f7fa" class="b" textLength="39.0" lengthAdjust="spacingAndGlyphs">.xMMd</text>
+<text x="172.2" y="315" fill="#61afef" class="b" textLength="132.6" lengthAdjust="spacingAndGlyphs">;ccccccccccccccc;</text>
+<text x="24" y="332" fill="#61afef" class="b" textLength="54.6" lengthAdjust="spacingAndGlyphs">cccccc;</text>
+<text x="78.6" y="332" fill="#f5f7fa" class="b" textLength="85.8" lengthAdjust="spacingAndGlyphs">dNMWXXXWM0:</text>
+<text x="164.4" y="332" fill="#61afef" class="b" textLength="132.6" lengthAdjust="spacingAndGlyphs">;cccccccccccccc:,</text>
+<text x="24" y="349" fill="#61afef" class="b" textLength="70.2" lengthAdjust="spacingAndGlyphs">cccccccc;</text>
+<text x="94.2" y="349" fill="#f5f7fa" class="b" textLength="54.6" lengthAdjust="spacingAndGlyphs">.:odl:.</text>
+<text x="148.8" y="349" fill="#61afef" class="b" textLength="140.4" lengthAdjust="spacingAndGlyphs">;cccccccccccccc:,.</text>
+<text x="24" y="366" fill="#61afef" class="b" textLength="249.6" lengthAdjust="spacingAndGlyphs">:cccccccccccccccccccccccccccc:'.</text>
+<text x="24" y="383" fill="#61afef" class="b" textLength="226.2" lengthAdjust="spacingAndGlyphs">.:cccccccccccccccccccccc:;,..</text>
+<text x="39.6" y="400" fill="#61afef" class="b" textLength="171.6" lengthAdjust="spacingAndGlyphs">'::cccccccccccccc::;,.</text>
+<text x="352" y="94" fill="#61afef" class="b" textLength="101.4" lengthAdjust="spacingAndGlyphs">parker@github</text>
+<text x="352" y="111" fill="#7f8796" textLength="101.4" lengthAdjust="spacingAndGlyphs">-------------</text>
+<text x="352" y="132" fill="#c678dd" class="b" textLength="46.8" lengthAdjust="spacingAndGlyphs">Degree</text>
+<text x="437.8" y="132" fill="#d7dae0" textLength="374.4" lengthAdjust="spacingAndGlyphs">M.A. Quantitative Economics, Cal State Fullerton</text>
+<text x="437.8" y="151" fill="#d7dae0" textLength="312.0" lengthAdjust="spacingAndGlyphs">B.A. Economics, Cal State San Bernardino</text>
+<text x="352" y="170" fill="#c678dd" class="b" textLength="62.4" lengthAdjust="spacingAndGlyphs">Location</text>
+<text x="437.8" y="170" fill="#d7dae0" textLength="148.2" lengthAdjust="spacingAndGlyphs">Southern California</text>
+<text x="352" y="189" fill="#c678dd" class="b" textLength="39.0" lengthAdjust="spacingAndGlyphs">Focus</text>
+<text x="437.8" y="189" fill="#d7dae0" textLength="366.6" lengthAdjust="spacingAndGlyphs">Causal inference, health economics, forecasting</text>
+<text x="352" y="208" fill="#c678dd" class="b" textLength="70.2" lengthAdjust="spacingAndGlyphs">Interests</text>
+<text x="437.8" y="208" fill="#d7dae0" textLength="358.8" lengthAdjust="spacingAndGlyphs">Econometrics, Linux, machine and deep learning</text>
+<text x="352" y="227" fill="#c678dd" class="b" textLength="46.8" lengthAdjust="spacingAndGlyphs">Thesis</text>
+<text x="437.8" y="227" fill="#d7dae0" textLength="265.2" lengthAdjust="spacingAndGlyphs">Medicaid expansion and tobacco use</text>
+<text x="352" y="246" fill="#c678dd" class="b" textLength="62.4" lengthAdjust="spacingAndGlyphs">Building</text>
+<text x="437.8" y="246" fill="#d7dae0" textLength="374.4" lengthAdjust="spacingAndGlyphs">spawn, for running AI coding agents side by side</text>
+<text x="352" y="265" fill="#c678dd" class="b" textLength="70.2" lengthAdjust="spacingAndGlyphs">Languages</text>
+<text x="437.8" y="265" fill="#d7dae0" textLength="265.2" lengthAdjust="spacingAndGlyphs">Python, R, Stata, SQL, Bash, LaTeX</text>
+<text x="352" y="284" fill="#c678dd" class="b" textLength="54.6" lengthAdjust="spacingAndGlyphs">Methods</text>
+<text x="437.8" y="284" fill="#d7dae0" textLength="319.8" lengthAdjust="spacingAndGlyphs">Diff-in-diff, IV, panel data, time series</text>
+<text x="352" y="303" fill="#c678dd" class="b" textLength="15.6" lengthAdjust="spacingAndGlyphs">OS</text>
+<text x="437.8" y="303" fill="#d7dae0" textLength="140.4" lengthAdjust="spacingAndGlyphs">Fedora Linux (WSL)</text>
+<text x="352" y="322" fill="#c678dd" class="b" textLength="39.0" lengthAdjust="spacingAndGlyphs">Shell</text>
+<text x="437.8" y="322" fill="#d7dae0" textLength="23.4" lengthAdjust="spacingAndGlyphs">zsh</text>
+<text x="352" y="341" fill="#c678dd" class="b" textLength="62.4" lengthAdjust="spacingAndGlyphs">Terminal</text>
+<text x="437.8" y="341" fill="#d7dae0" textLength="31.2" lengthAdjust="spacingAndGlyphs">tmux</text>
+<rect x="352" y="358" width="24" height="14" rx="3" fill="#e06c75"/>
+<rect x="382" y="358" width="24" height="14" rx="3" fill="#e5c07b"/>
+<rect x="412" y="358" width="24" height="14" rx="3" fill="#98c379"/>
+<rect x="442" y="358" width="24" height="14" rx="3" fill="#56b6c2"/>
+<rect x="472" y="358" width="24" height="14" rx="3" fill="#61afef"/>
+<rect x="502" y="358" width="24" height="14" rx="3" fill="#c678dd"/>
 </svg>
