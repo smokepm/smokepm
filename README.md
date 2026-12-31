@@ -17,15 +17,6 @@ An open-source tool for running several Claude Code agents at once, one per fold
 
 [Code and documentation](https://github.com/smokepm/spawn) · [Changelog](https://github.com/smokepm/spawn/blob/main/CHANGELOG.md)
 
-## Experience
-
-| Role | Organization | Dates |
-|---|---|---|
-| Financial Analyst | Local government finance | Current |
-| Graduate Assistant | Woods Center for Economic Analysis and Forecasting, Cal State Fullerton | From fall 2024 |
-| Teaching Assistant and Tutor | Department of Economics, Cal State Fullerton | From August 2024 |
-| Research Data Analyst | USC Keck School of Medicine | January 2023 to April 2024 |
-
 ## Education
 
 - **M.A. in Quantitative Economics**, California State University, Fullerton. Concentration in data analytics and machine learning.
