@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/card.svg" width="880" alt="Terminal card with the Fedora logo in ASCII art. Parker Morrow, financial analyst in local government finance. M.A. Quantitative Economics, Cal State Fullerton. B.A. Economics, Cal State San Bernardino. Southern California. Focus: causal inference, health economics, forecasting. Languages: Python, R, Stata, SQL, Bash, LaTeX.">
+  <img src="assets/card.svg" width="880" alt="Terminal card with the Fedora logo in ASCII art. Parker Morrow, financial analyst in local government finance. M.A. Quantitative Economics, Cal State Fullerton. B.A. Economics, Cal State San Bernardino. Southern California. Focus: causal inference, health economics, forecasting. Languages: Python, R, SQL, Stata, Bash, JavaScript, LaTeX. Tools: Excel automation, Power BI, Git, Claude Code.">
 </p>
 
-Financial analyst in local government finance, preparing annual special district levies. I hold an M.A. in Quantitative Economics, and my research applies causal inference to large survey datasets to evaluate health policy.
+Financial analyst in local government finance, preparing annual special district levies and building Python tools that automate and check the work. I hold an M.A. in Quantitative Economics, and my research applies causal inference to large survey datasets to evaluate health policy.
 
 ## Research
 
@@ -54,11 +54,18 @@ An open-source tool for running several Claude Code agents at once, one per fold
 
 | Area | Tools and methods |
 |---|---|
-| **Languages** | Python, R, Stata, SQL, Bash, LaTeX |
-| **Methods** | Difference-in-differences, instrumental variables, panel data, time series, text analysis |
-| **Python** | pandas, NumPy, statsmodels, scikit-learn, Hugging Face Transformers |
-| **R** | did, fixest, dplyr, ggplot2 |
+| **Languages** | Python, R, SQL, Stata, SPSS, Bash, JavaScript, PowerShell, LaTeX |
+| **Statistics** | Difference-in-differences, instrumental variables, panel data, time series (ARIMA), weighted survey data |
+| **Data** | pandas, NumPy, SQLite, MySQL, data validation and reconciliation |
+| **Machine learning** | scikit-learn, statsmodels, Hugging Face Transformers, text analysis, LLM fine-tuning |
+| **R packages** | did, fixest, dplyr, readr, ggplot2, with rpy2 to call R from Python |
+| **Excel automation** | openpyxl, XlsxWriter, xlwings, win32com |
+| **PDF and Word** | PyMuPDF, pdfplumber, pypdf, python-docx |
+| **Geospatial** | Shapely |
+| **Charts** | Matplotlib, Seaborn, Plotly, ggplot2, Power BI |
+| **Software** | Git, GitHub Actions, pytest, ShellCheck, Linux, tmux, command-line tools |
+| **AI agents** | Claude Code, multi-agent workflows, automated checking of agent output |
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/parker-morrow-1b0831189/)
+[Website](https://smokepm.github.io/) · [CV](https://smokepm.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/parker-morrow-1b0831189/)
