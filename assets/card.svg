@@ -76,24 +76,22 @@
 <text x="437.8" y="189" fill="#d7dae0" textLength="148.2" lengthAdjust="spacingAndGlyphs">Southern California</text>
 <text x="352" y="208" fill="#c678dd" class="b" textLength="39.0" lengthAdjust="spacingAndGlyphs">Focus</text>
 <text x="437.8" y="208" fill="#d7dae0" textLength="366.6" lengthAdjust="spacingAndGlyphs">Causal inference, health economics, forecasting</text>
-<text x="352" y="227" fill="#c678dd" class="b" textLength="46.8" lengthAdjust="spacingAndGlyphs">Thesis</text>
-<text x="437.8" y="227" fill="#d7dae0" textLength="265.2" lengthAdjust="spacingAndGlyphs">Medicaid expansion and tobacco use</text>
-<text x="352" y="246" fill="#c678dd" class="b" textLength="62.4" lengthAdjust="spacingAndGlyphs">Building</text>
-<text x="437.8" y="246" fill="#d7dae0" textLength="374.4" lengthAdjust="spacingAndGlyphs">spawn, for running AI coding agents side by side</text>
-<text x="352" y="265" fill="#c678dd" class="b" textLength="70.2" lengthAdjust="spacingAndGlyphs">Languages</text>
-<text x="437.8" y="265" fill="#d7dae0" textLength="358.8" lengthAdjust="spacingAndGlyphs">Python, R, SQL, Stata, Bash, JavaScript, LaTeX</text>
-<text x="352" y="284" fill="#c678dd" class="b" textLength="54.6" lengthAdjust="spacingAndGlyphs">Methods</text>
-<text x="437.8" y="284" fill="#d7dae0" textLength="319.8" lengthAdjust="spacingAndGlyphs">Diff-in-diff, IV, panel data, time series</text>
-<text x="352" y="303" fill="#c678dd" class="b" textLength="15.6" lengthAdjust="spacingAndGlyphs">OS</text>
-<text x="437.8" y="303" fill="#d7dae0" textLength="140.4" lengthAdjust="spacingAndGlyphs">Fedora Linux (WSL)</text>
-<text x="352" y="322" fill="#c678dd" class="b" textLength="39.0" lengthAdjust="spacingAndGlyphs">Tools</text>
-<text x="437.8" y="322" fill="#d7dae0" textLength="343.2" lengthAdjust="spacingAndGlyphs">Excel automation, Power BI, Git, Claude Code</text>
-<text x="352" y="341" fill="#c678dd" class="b" textLength="39.0" lengthAdjust="spacingAndGlyphs">Shell</text>
-<text x="437.8" y="341" fill="#d7dae0" textLength="93.6" lengthAdjust="spacingAndGlyphs">zsh and tmux</text>
-<rect x="352" y="358" width="24" height="14" rx="3" fill="#e06c75"/>
-<rect x="382" y="358" width="24" height="14" rx="3" fill="#e5c07b"/>
-<rect x="412" y="358" width="24" height="14" rx="3" fill="#98c379"/>
-<rect x="442" y="358" width="24" height="14" rx="3" fill="#56b6c2"/>
-<rect x="472" y="358" width="24" height="14" rx="3" fill="#61afef"/>
-<rect x="502" y="358" width="24" height="14" rx="3" fill="#c678dd"/>
+<text x="352" y="227" fill="#c678dd" class="b" textLength="62.4" lengthAdjust="spacingAndGlyphs">Building</text>
+<text x="437.8" y="227" fill="#d7dae0" textLength="374.4" lengthAdjust="spacingAndGlyphs">spawn, for running AI coding agents side by side</text>
+<text x="352" y="246" fill="#c678dd" class="b" textLength="70.2" lengthAdjust="spacingAndGlyphs">Languages</text>
+<text x="437.8" y="246" fill="#d7dae0" textLength="358.8" lengthAdjust="spacingAndGlyphs">Python, R, SQL, Stata, Bash, JavaScript, LaTeX</text>
+<text x="352" y="265" fill="#c678dd" class="b" textLength="54.6" lengthAdjust="spacingAndGlyphs">Methods</text>
+<text x="437.8" y="265" fill="#d7dae0" textLength="319.8" lengthAdjust="spacingAndGlyphs">Diff-in-diff, IV, panel data, time series</text>
+<text x="352" y="284" fill="#c678dd" class="b" textLength="15.6" lengthAdjust="spacingAndGlyphs">OS</text>
+<text x="437.8" y="284" fill="#d7dae0" textLength="140.4" lengthAdjust="spacingAndGlyphs">Fedora Linux (WSL)</text>
+<text x="352" y="303" fill="#c678dd" class="b" textLength="39.0" lengthAdjust="spacingAndGlyphs">Tools</text>
+<text x="437.8" y="303" fill="#d7dae0" textLength="343.2" lengthAdjust="spacingAndGlyphs">Excel automation, Power BI, Git, Claude Code</text>
+<text x="352" y="322" fill="#c678dd" class="b" textLength="39.0" lengthAdjust="spacingAndGlyphs">Shell</text>
+<text x="437.8" y="322" fill="#d7dae0" textLength="93.6" lengthAdjust="spacingAndGlyphs">zsh and tmux</text>
+<rect x="352" y="339" width="24" height="14" rx="3" fill="#e06c75"/>
+<rect x="382" y="339" width="24" height="14" rx="3" fill="#e5c07b"/>
+<rect x="412" y="339" width="24" height="14" rx="3" fill="#98c379"/>
+<rect x="442" y="339" width="24" height="14" rx="3" fill="#56b6c2"/>
+<rect x="472" y="339" width="24" height="14" rx="3" fill="#61afef"/>
+<rect x="502" y="339" width="24" height="14" rx="3" fill="#c678dd"/>
 </svg>
